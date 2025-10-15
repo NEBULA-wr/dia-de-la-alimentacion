@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Día Mundial de la Alimentación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="nav-logo">🍎 Día de la Alimentación</h1>
+        <ul class="nav-menu">
+          <li><a href="#comparacion" class="nav-link">Alimentos</a></li>
+          <li><a href="#enfermedades" class="nav-link">Enfermedades</a></li>
+          <li><a href="#micronutrientes" class="nav-link">Nutrientes</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">Día Mundial de la Alimentación</h1>
+          <p class="hero-subtitle">16 de Octubre - Promoviendo una alimentación consciente y saludable</p>
+          <p class="hero-description">Descubre la importancia de elegir alimentos nutritivos para una vida plena y saludable</p>
+        </div>
+      </section>
+
+      <section id="comparacion" class="comparison-section">
+        <div class="container">
+          <h2 class="section-title">Alimentos Saludables vs No Saludables</h2>
+          <p class="section-intro">Conoce las diferencias y toma decisiones informadas</p>
+
+          <div class="comparison-grid">
+            <div class="food-category healthy">
+              <h3 class="category-title">Alimentos Saludables</h3>
+              <div class="food-cards">
+                <div class="food-card" data-food="verduras">
+                  <div class="food-image">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Verduras frescas">
+                  </div>
+                  <h4>Verduras y Hortalizas</h4>
+                  <p class="benefits">Ricas en vitaminas, minerales y fibra. Fortalecen el sistema inmune y mejoran la digestión.</p>
+                  <button class="info-btn" data-modal="verduras">Más información</button>
+                </div>
+
+                <div class="food-card" data-food="frutas">
+                  <div class="food-image">
+                    <img src="https://images.pexels.com/photos/1132047/pexels-photo-1132047.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Frutas frescas">
+                  </div>
+                  <h4>Frutas Frescas</h4>
+                  <p class="benefits">Fuente natural de vitaminas, antioxidantes y energía saludable.</p>
+                  <button class="info-btn" data-modal="frutas">Más información</button>
+                </div>
+
+                <div class="food-card" data-food="granos">
+                  <div class="food-image">
+                    <img src="https://images.pexels.com/photos/4198018/pexels-photo-4198018.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Granos integrales">
+                  </div>
+                  <h4>Granos Integrales</h4>
+                  <p class="benefits">Proporcionan energía sostenida, fibra y nutrientes esenciales.</p>
+                  <button class="info-btn" data-modal="granos">Más información</button>
+                </div>
+
+                <div class="food-card" data-food="proteinas">
+                  <div class="food-image">
+                    <img src="https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Proteínas saludables">
+                  </div>
+                  <h4>Proteínas Magras</h4>
+                  <p class="benefits">Esenciales para el desarrollo muscular y reparación celular.</p>
+                  <button class="info-btn" data-modal="proteinas">Más información</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="food-category unhealthy">
+              <h3 class="category-title">Alimentos No Saludables</h3>
+              <div class="food-cards">
+                <div class="food-card" data-food="comida-rapida">
+                  <div class="food-image">
+                    <img src="https://images.pexels.com/photos/1639565/pexels-photo-1639565.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Comida rápida">
+                  </div>
+                  <h4>Comida Rápida</h4>
+                  <p class="dangers">Alto contenido en grasas trans, sodio y calorías vacías.</p>
+                  <button class="info-btn" data-modal="comida-rapida">Por qué evitarla</button>
+                </div>
+
+                <div class="food-card" data-food="bebidas-azucaradas">
+                  <div class="food-image">
+                    <img src="https://images.pexels.com/photos/2775860/pexels-photo-2775860.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Bebidas azucaradas">
+                  </div>
+                  <h4>Bebidas Azucaradas</h4>
+                  <p class="dangers">Exceso de azúcares refinados que aumentan el riesgo de diabetes.</p>
+                  <button class="info-btn" data-modal="bebidas-azucaradas">Por qué evitarla</button>
+                </div>
+
+                <div class="food-card" data-food="procesados">
+                  <div class="food-image">
+                    <img src="https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Alimentos procesados">
+                  </div>
+                  <h4>Alimentos Ultra-procesados</h4>
+                  <p class="dangers">Contienen aditivos, conservantes y bajo valor nutricional.</p>
+                  <button class="info-btn" data-modal="procesados">Por qué evitarla</button>
+                </div>
+
+                <div class="food-card" data-food="dulces">
+                  <div class="food-image">
+                    <img src="https://images.pexels.com/photos/3776942/pexels-photo-3776942.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Dulces y golosinas">
+                  </div>
+                  <h4>Dulces y Golosinas</h4>
+                  <p class="dangers">Alto contenido de azúcar refinado y grasas saturadas.</p>
+                  <button class="info-btn" data-modal="dulces">Por qué evitarla</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="enfermedades" class="diseases-section">
+        <div class="container">
+          <h2 class="section-title">Enfermedades Relacionadas con la Alimentación</h2>
+          <p class="section-intro">La mala alimentación es la causa principal de muchas enfermedades crónicas</p>
+
+          <div class="diseases-grid">
+            <div class="disease-card" data-disease="obesidad">
+              <div class="disease-icon">⚖️</div>
+              <h3>Obesidad</h3>
+              <p class="disease-description">Acumulación excesiva de grasa corporal por consumo de calorías excesivas.</p>
+              <div class="disease-stats">
+                <span class="stat-label">Población afectada:</span>
+                <span class="stat-value">650 millones adultos</span>
+              </div>
+              <button class="info-btn disease-btn" data-modal="obesidad">Ver más</button>
+            </div>
+
+            <div class="disease-card" data-disease="diabetes">
+              <div class="disease-icon">💉</div>
+              <h3>Diabetes Tipo 2</h3>
+              <p class="disease-description">Enfermedad metabólica causada por resistencia a la insulina.</p>
+              <div class="disease-stats">
+                <span class="stat-label">Población afectada:</span>
+                <span class="stat-value">422 millones adultos</span>
+              </div>
+              <button class="info-btn disease-btn" data-modal="diabetes">Ver más</button>
+            </div>
+
+            <div class="disease-card" data-disease="hipertension">
+              <div class="disease-icon">❤️</div>
+              <h3>Hipertensión Arterial</h3>
+              <p class="disease-description">Presión sanguínea elevada relacionada con alto consumo de sodio.</p>
+              <div class="disease-stats">
+                <span class="stat-label">Población afectada:</span>
+                <span class="stat-value">1,280 millones adultos</span>
+              </div>
+              <button class="info-btn disease-btn" data-modal="hipertension">Ver más</button>
+            </div>
+
+            <div class="disease-card" data-disease="colesterol">
+              <div class="disease-icon">🫀</div>
+              <h3>Colesterol Alto</h3>
+              <p class="disease-description">Niveles elevados de lípidos en sangre por dieta alta en grasas saturadas.</p>
+              <div class="disease-stats">
+                <span class="stat-label">Población afectada:</span>
+                <span class="stat-value">39% de adultos</span>
+              </div>
+              <button class="info-btn disease-btn" data-modal="colesterol">Ver más</button>
+            </div>
+
+            <div class="disease-card" data-disease="osteoporosis">
+              <div class="disease-icon">🦴</div>
+              <h3>Osteoporosis</h3>
+              <p class="disease-description">Debilitamiento óseo por deficiencia de calcio y vitamina D.</p>
+              <div class="disease-stats">
+                <span class="stat-label">Población afectada:</span>
+                <span class="stat-value">200 millones personas</span>
+              </div>
+              <button class="info-btn disease-btn" data-modal="osteoporosis">Ver más</button>
+            </div>
+
+            
+
+            <div class="disease-card" data-disease="anemia">
+              <div class="disease-icon">🩸</div>
+              <h3>Anemia</h3>
+              <p class="disease-description">Deficiencia de hierro que reduce el transporte de oxígeno.</p>
+              <div class="disease-stats">
+                <span class="stat-label">Población afectada:</span>
+                <span class="stat-value">1,620 millones personas</span>
+              </div>
+              <button class="info-btn disease-btn" data-modal="anemia">Ver más</button>
+            </div>
+          </div>
+
+          <h1>Enfermedades psicologicas</h1>
+
+
+              <div class="disease-card" data-disease="anorexia" style="margin-top: 10px; margin-bottom: 20px;">
+                <div class="disease-icon">🍽️</div>
+                <h3>Anorexia</h3>
+                <p class="disease-description">Trastorno alimentario caracterizado por restricción extrema de la ingesta de alimentos y miedo intenso a ganar peso.</p>
+                <div class="disease-stats">
+                <span class="stat-label">Población afectada:</span>
+                <span class="stat-value">13 millones personas</span>
+                </div>
+                <button class="info-btn disease-btn" data-modal="anorexia">Ver más</button>
+              </div>
+
+              <div class="disease-card" data-disease="bulimia" style="margin-top: 10px; margin-bottom: 20px;">
+                <div class="disease-icon">🍽️</div>
+                <h3>Bulimia</h3>
+                <p class="disease-description">Trastorno alimentario caracterizado por episodios de ingesta excesiva seguidos de conductas compensatorias como el vómito.</p>
+                <div class="disease-stats">
+                <span class="stat-label">Población afectada:</span>
+                <span class="stat-value">12 millones personas</span>
+                </div>
+                <button class="info-btn disease-btn" data-modal="bulimia">Ver más</button>
+              </div>
+
+              <div class="disease-card" data-disease="ortorexia" style="margin-top: 10px; margin-bottom: 20px;">
+                <div class="disease-icon">🥗</div>
+                <h3>Ortorexia</h3>
+                <p class="disease-description">Trastorno caracterizado por una obsesión poco saludable por comer alimentos considerados saludables y evitar los que no lo son.</p>
+                <div class="disease-stats">
+                <span class="stat-label">Población afectada:</span>
+                <span class="stat-value">No hay datos precisos</span>
+                </div>
+                <button class="info-btn disease-btn" data-modal="ortorexia">Ver más</button>
+              </div>
+              </div>
+              <button class="info-btn disease-btn" data-modal="trastorno_bipolar">Ver más</button>
+            </div>
+          
+         
+
+          <div class="prevention-box">
+            <h3>🛡️ La Prevención está en tus Manos</h3>
+            <p>El 80% de las enfermedades cardiovasculares prematuras, el 80% de la diabetes tipo 2 y el 40% de los cánceres pueden prevenirse con una alimentación saludable, actividad física regular y evitando el tabaco.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="historia" class="timeline-section">
+        <div class="container">
+          <h2 class="section-title">Historia del Día Mundial de la Alimentación</h2>
+          <p class="section-intro">Un recorrido por los momentos clave en la concienciación alimentaria</p>
+
+          <div class="timeline">
+            <div class="timeline-item" data-year="1945">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">1945</span>
+                <h3>Fundación de la FAO</h3>
+                <p>Se establece la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO) con el objetivo de erradicar el hambre mundial.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-year="1979">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">1979</span>
+                <h3>Primer Día Mundial de la Alimentación</h3>
+                <p>Se celebra por primera vez el 16 de octubre, conmemorando la fundación de la FAO y promoviendo la conciencia sobre el hambre mundial.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-year="1996">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">1996</span>
+                <h3>Cumbre Mundial sobre la Alimentación</h3>
+                <p>Los líderes mundiales se comprometen a reducir a la mitad el número de personas desnutridas para 2015.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-year="2015">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2015</span>
+                <h3>Objetivos de Desarrollo Sostenible</h3>
+                <p>Se adopta el ODS 2: Hambre Cero, con la meta de acabar con el hambre y la malnutrición para 2030.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-year="2025">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2025</span>
+                <h3>Acción Global Continua</h3>
+                <p>Más de 150 países participan activamente promoviendo sistemas alimentarios sostenibles y equitativos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="micronutrientes" class="micronutrients-section">
+        <div class="container">
+          <h2 class="section-title">La Importancia de los Micronutrientes</h2>
+          <p class="section-intro">Pequeños nutrientes, grandes beneficios para tu salud</p>
+
+          <div class="micronutrients-grid">
+            <div class="nutrient-card" data-nutrient="vitamina-a">
+              <div class="nutrient-icon">A</div>
+              <h3>Vitamina A</h3>
+              <p class="nutrient-function">Esencial para la visión, el sistema inmune y la salud de la piel.</p>
+              <p class="nutrient-sources">Fuentes: Zanahorias, batatas, espinacas, hígado</p>
+              <div class="nutrient-meter">
+                <div class="meter-fill" data-percent="85"></div>
+              </div>
+            </div>
+
+            <div class="nutrient-card" data-nutrient="vitamina-c">
+              <div class="nutrient-icon">C</div>
+              <h3>Vitamina C</h3>
+              <p class="nutrient-function">Poderoso antioxidante que refuerza el sistema inmunológico.</p>
+              <p class="nutrient-sources">Fuentes: Cítricos, kiwi, pimientos, brócoli</p>
+              <div class="nutrient-meter">
+                <div class="meter-fill" data-percent="90"></div>
+              </div>
+            </div>
+
+            <div class="nutrient-card" data-nutrient="vitamina-d">
+              <div class="nutrient-icon">D</div>
+              <h3>Vitamina D</h3>
+              <p class="nutrient-function">Crucial para la salud ósea y la absorción de calcio.</p>
+              <p class="nutrient-sources">Fuentes: Sol, pescados grasos, lácteos fortificados</p>
+              <div class="nutrient-meter">
+                <div class="meter-fill" data-percent="75"></div>
+              </div>
+            </div>
+
+            <div class="nutrient-card" data-nutrient="hierro">
+              <div class="nutrient-icon">Fe</div>
+              <h3>Hierro</h3>
+              <p class="nutrient-function">Fundamental para el transporte de oxígeno en la sangre.</p>
+              <p class="nutrient-sources">Fuentes: Carnes rojas, legumbres, espinacas</p>
+              <div class="nutrient-meter">
+                <div class="meter-fill" data-percent="80"></div>
+              </div>
+            </div>
+
+            <div class="nutrient-card" data-nutrient="calcio">
+              <div class="nutrient-icon">Ca</div>
+              <h3>Calcio</h3>
+              <p class="nutrient-function">Esencial para huesos y dientes fuertes.</p>
+              <p class="nutrient-sources">Fuentes: Lácteos, brócoli, almendras, tofu</p>
+              <div class="nutrient-meter">
+                <div class="meter-fill" data-percent="88"></div>
+              </div>
+            </div>
+
+            <div class="nutrient-card" data-nutrient="zinc">
+              <div class="nutrient-icon">Zn</div>
+              <h3>Zinc</h3>
+              <p class="nutrient-function">Apoya el sistema inmune y la cicatrización de heridas.</p>
+              <p class="nutrient-sources">Fuentes: Mariscos, carne, legumbres, semillas</p>
+              <div class="nutrient-meter">
+                <div class="meter-fill" data-percent="82"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="deficiency-warning">
+            <h3>Consecuencias de la Deficiencia de Micronutrientes</h3>
+            <div class="warning-grid">
+              <div class="warning-item">
+                <span class="warning-icon">⚠️</span>
+                <p>Sistema inmune debilitado</p>
+              </div>
+              <div class="warning-item">
+                <span class="warning-icon">⚠️</span>
+                <p>Fatiga crónica y anemia</p>
+              </div>
+              <div class="warning-item">
+                <span class="warning-icon">⚠️</span>
+                <p>Problemas de crecimiento en niños</p>
+              </div>
+              <div class="warning-item">
+                <span class="warning-icon">⚠️</span>
+                <p>Mayor riesgo de enfermedades</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="container">
+          <h2>Comienza Tu Cambio Hoy</h2>
+          <p>Pequeñas decisiones alimenticias pueden generar grandes cambios en tu salud</p>
+          <button class="cta-button" id="startJourney">Comprométete con tu Salud</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Día Mundial de la Alimentación. Educación para una vida más saludable.</p>
+      </div>
+    </footer>
+
+    <div class="modal" id="foodModal">
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="modal-body"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
